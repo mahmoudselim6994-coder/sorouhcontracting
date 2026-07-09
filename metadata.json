@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sorouh Contracting",
+  "description": "Sorouh Contracting official website - شركة صروح المقاولات",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
